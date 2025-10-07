@@ -6,7 +6,3 @@
 - 🏥 Healthcare Technology
 
 
-🌱 Currently Exploring
-- 🚀 Building AI apps for astronomy 
-- 🧬 Improving healtcare using AI
-
